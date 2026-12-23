@@ -10,9 +10,10 @@ Demo website kedai kopi & ruang santai, dibuat oleh **Zennn Dev** sebagai contoh
 
 - Hero dengan menu andalan + harga
 - Bagian Tentang, Menu, dan Galeri
-- Info kunjungan: jam buka, lokasi, dan tombol **Pesan via WhatsApp**
+- Status buka/tutup otomatis dari daftar jam
+- Info kunjungan: jam buka, lokasi, dan tombol **Pesan via Telegram**
 - Strip info berjalan (biji lokal, sangrai segar, manual brew, Wi-Fi)
-- Cepat dibuka, enak dibaca di HP, satu file HTML utuh (offline-friendly)
+- Cepat dibuka, enak dibaca di HP, semua aset lokal (offline-friendly)
 
 ## Pesan Website Seperti Ini
 
@@ -22,7 +23,13 @@ Demo website kedai kopi & ruang santai, dibuat oleh **Zennn Dev** sebagai contoh
 
 ## Teknologi
 
-Satu file `index.html` (HTML + CSS + JavaScript vanilla, tanpa build step). Buka langsung di browser atau serve folder ini dengan server statis apa pun.
+`index.html` (HTML + CSS + JavaScript, tanpa build step) ditambah folder `assets/`. Buka langsung di browser atau serve folder ini dengan server statis apa pun. Tidak ada permintaan ke server luar saat halaman dibuka.
+
+- Animasi: GSAP (ScrollTrigger, SplitText) dan Lenis di `assets/vendor/`. Halaman tetap lengkap tanpa keduanya.
+- Font di `assets/fonts/`, ikon Lucide tertanam di HTML.
+- Lisensi pihak ketiga: lihat `assets/LISENSI-PIHAK-KETIGA.txt`.
+
+Bagian yang perlu diubah ditandai komentar `GANTI` di `index.html`.
 
 ---
 
