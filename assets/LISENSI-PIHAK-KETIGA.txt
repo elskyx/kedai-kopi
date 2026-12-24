@@ -174,8 +174,8 @@ Foto (CC0 / domain publik, dipotong dan disesuaikan warnanya)
 menu-kopi.webp     https://www.rawpixel.com/image/5915128/image-public-domain-person-coffee
 galeri-tuang.webp  https://www.rawpixel.com/image/5926501/photo-image-public-domain-hands-person
 galeri-ceri.webp   https://stocksnap.io/photo/red-coffee-O97MUX3RBS
-menu-nonkopi.webp  StockSnap, kode foto NOXXUWUBGJ
-menu-makanan.webp  StockSnap, kode foto BTS87FY8YX
+menu-nonkopi.webp  https://stocksnap.io/photo/hot-chocolate-TKMJJ9D81G
+menu-makanan.webp  https://stocksnap.io/photo/bread-food-LAH2QU8ASJ
 
 CC0: https://creativecommons.org/publicdomain/zero/1.0/
 Atribusi tidak wajib. Foto lain di folder assets/ berasal dari versi awal template.
