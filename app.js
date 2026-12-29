@@ -143,10 +143,32 @@ document.documentElement.classList.add('js');
 let io;
 function revealInit(){
   io&&io.disconnect();
-  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
-  $$('.view.on .reveal:not(.in)').forEach(el=>io.observe(el));
-  setTimeout(()=>$$('.reveal').forEach(el=>el.classList.add('in')),2600);
+  if(!('IntersectionObserver' in window)){$$('.reveal').forEach(el=>el.classList.add('in'));return}
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  $$('.view.on .reveal:not(.in),.site-foot .reveal:not(.in)').forEach(el=>io.observe(el));
 }
+/* faq accordion: smooth height, one open */
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function faqToggle(d,open){
+  const p=d.querySelector('p');
+  if(reduceMotion||!d.animate){d.open=open;return}
+  if(d.dataset.anim)return;
+  d.dataset.anim='1';
+  const start=d.offsetHeight;
+  if(open)d.open=true;
+  const end=open?d.scrollHeight+1:d.querySelector('summary').offsetHeight+45;
+  if(p)p.animate([{opacity:open?0:1,transform:`translateY(${open?-6:0}px)`},{opacity:open?1:0,transform:`translateY(${open?0:-6}px)`}],{duration:300,easing:'ease-out',fill:'both'});
+  const anim=d.animate([{height:start+'px'},{height:end+'px'}],{duration:320,easing:'cubic-bezier(.2,.8,.2,1)'});
+  anim.onfinish=()=>{if(!open)d.open=false;delete d.dataset.anim};
+}
+$$('.faq details').forEach(d=>{
+  d.querySelector('summary').addEventListener('click',e=>{
+    e.preventDefault();
+    const willOpen=!d.open;
+    if(willOpen)$$('.faq details[open]').forEach(o=>{if(o!==d)faqToggle(o,false)});
+    faqToggle(d,willOpen);
+  });
+});
 renderMenu();renderCart();
 const start=(location.hash||'#beranda').slice(1);
 go(['beranda','menu','galeri','reservasi','tentang'].includes(start)?start:'beranda');
