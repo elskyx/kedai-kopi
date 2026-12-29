@@ -44,7 +44,7 @@ nav.topnav .wrap{display:flex;align-items:center;justify-content:space-between;h
 section{padding:110px 0}
 .sec-head{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:end;margin-bottom:52px}
 .sec-head p{color:var(--muted);max-width:44ch}
-.wrap.page-head{padding-top:72px;padding-bottom:8px}
+.wrap.page-head{padding-top:44px;padding-bottom:8px}
 /* hero */
 .hero{padding:64px 0 90px}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:end}
@@ -210,7 +210,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--accent);outline-
  .wrap{padding:0 20px}.menu{display:none}
  .hero{padding:36px 0 60px}.hero-grid,.sec-head,.faq,.split,.promo{grid-template-columns:1fr}
  .hero-img img{height:380px}.hero-card{left:14px;right:14px}
- section{padding:68px 0}.wrap.page-head{padding-top:44px;padding-bottom:4px}
+ section{padding:68px 0}.wrap.page-head{padding-top:30px;padding-bottom:4px}
  .card{grid-template-columns:1fr;padding:32px;top:80px;min-height:0}.card img{height:230px}
  .look{grid-template-columns:1fr}.look figure:nth-child(3n+2){transform:none}.look img{height:290px}
  .packs{grid-template-columns:1fr}.pack.mid,.pack.hot{transform:none}
