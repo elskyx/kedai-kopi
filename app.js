@@ -173,3 +173,15 @@ renderMenu();renderCart();
 const start=(location.hash||'#beranda').slice(1);
 go(['beranda','menu','galeri','reservasi','tentang'].includes(start)?start:'beranda');
 if(location.search.includes('demo-cart')){cart=[{key:'ks|Es · gula normal',id:'ks',qty:2,note:'Es · gula normal'},{key:'pg|',id:'pg',qty:1,note:''}];renderCart();document.querySelector('.drawer').style.transition='none';openCart()}
+/* footer wordmark warm glow follows cursor, subtle */
+(function(){
+  const wm=document.querySelector('.wordmark');if(!wm||reduceMotion)return;
+  let raf=null;
+  wm.parentElement.addEventListener('pointermove',e=>{
+    if(raf)return;raf=requestAnimationFrame(()=>{raf=null;
+      const r=wm.getBoundingClientRect();
+      wm.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+      wm.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+    });
+  },{passive:true});
+})();
