@@ -173,15 +173,23 @@ renderMenu();renderCart();
 const start=(location.hash||'#beranda').slice(1);
 go(['beranda','menu','galeri','reservasi','tentang'].includes(start)?start:'beranda');
 if(location.search.includes('demo-cart')){cart=[{key:'ks|Es · gula normal',id:'ks',qty:2,note:'Es · gula normal'},{key:'pg|',id:'pg',qty:1,note:''}];renderCart();document.querySelector('.drawer').style.transition='none';openCart()}
-/* footer wordmark warm glow follows cursor, subtle */
+/* footer wordmark: warm glow + letters near pointer rise, subtle */
 (function(){
-  const wm=document.querySelector('.wordmark');if(!wm||reduceMotion)return;
+  const wm=document.querySelector('.wordmark');if(!wm)return;
+  const letters=[...wm.textContent].map(ch=>{const sp=document.createElement('span');sp.textContent=ch===' '?' ':ch;return sp});
+  wm.textContent='';letters.forEach(sp=>wm.appendChild(sp));
+  const clock=document.querySelector('#foot-clock');
+  const tick=()=>{if(clock)clock.textContent='Bintan '+new Date().toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit'}).replace(':','.')};
+  tick();setInterval(tick,30000);
+  if(reduceMotion)return;
   let raf=null;
   wm.parentElement.addEventListener('pointermove',e=>{
     if(raf)return;raf=requestAnimationFrame(()=>{raf=null;
       const r=wm.getBoundingClientRect();
       wm.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
       wm.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+      letters.forEach(sp=>{const lr=sp.getBoundingClientRect();const d=Math.abs(e.clientX-(lr.left+lr.width/2));const f=Math.max(0,1-d/260);sp.style.transform=`translateY(${(-12*f*f).toFixed(1)}px)`});
     });
   },{passive:true});
+  wm.parentElement.addEventListener('pointerleave',()=>letters.forEach(sp=>sp.style.transform=''));
 })();

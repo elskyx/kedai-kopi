@@ -180,7 +180,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--accent);outline-
 .foot-grid .live-status{display:inline-flex;align-items:center;gap:8px;background:#ffffff12;border:1px solid #ffffff2a;border-radius:999px;padding:6px 14px;margin:6px 0;color:var(--paper);font-weight:700;font-size:14px}
 .site-foot .btn:hover{transform:translateY(-2px) scale(1.02)}
 .site-foot .btn:active{transform:scale(.98)}
-.wordmark{--mx:50%;--my:30%;font-family:Newsreader,Georgia,serif;font-weight:600;font-size:clamp(72px,14vw,210px);line-height:.85;letter-spacing:-.03em;white-space:nowrap;transform:translateY(18%);color:transparent;background:radial-gradient(420px 240px at var(--mx) var(--my),rgba(224,138,82,.95),rgba(181,80,28,.35) 45%,transparent 70%),linear-gradient(180deg,#faf6ef 8%,#e7dcc6 42%,#b5501c 78%,#5c2c12 105%);-webkit-background-clip:text;background-clip:text;user-select:none}
+.wordmark{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:clamp(72px,14vw,210px);line-height:.85;letter-spacing:-.015em;white-space:nowrap;transform:translateY(18%);user-select:none}
+.wordmark span{display:inline-block;color:transparent;background:linear-gradient(180deg,#faf6ef 8%,#e7dcc6 42%,#c96a35 78%,#7a3c18 105%);-webkit-background-clip:text;background-clip:text;transition:transform .35s cubic-bezier(.2,.8,.2,1);will-change:transform}
 .foot-meta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:22px 0;border-top:1px solid #ffffff2a;color:#cfc4b2;font-size:14px}
 .to-top{background:#ffffff12;border:1px solid #ffffff2a;color:var(--paper);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;transition:background .25s,transform .25s}
 .to-top:hover{background:var(--accent);transform:translateY(-2px)}
@@ -220,7 +221,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--accent);outline-
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .bottom-nav{display:none}
 .reveal{transition:opacity .6s ease-out var(--d,0s),transform .6s ease-out var(--d,0s)}
-.js .wordmark.reveal{opacity:0;transform:translateY(calc(18% + 30px));transition:opacity .7s ease-out,transform .7s ease-out}
+.js .wordmark.reveal{opacity:1;transform:translateY(18%)}
 .js .wordmark.reveal.in{opacity:1;transform:translateY(18%)}
 .js .reveal{opacity:0;transform:translateY(24px)}
 .js .reveal.in{opacity:1;transform:none}
