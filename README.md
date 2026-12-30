@@ -1,50 +1,42 @@
-# Kopi Senja — Template Website Kedai Kopi
+# Kopi Senja — Coffee Shop Website Template
 
-Template website kedai kopi yang lengkap dan hidup, bukan landing page doang.
-Dibangun dengan HTML, CSS, dan JavaScript murni — tanpa framework, tanpa build step.
-Tinggal buka `index.html` atau deploy ke hosting statis mana pun.
+A complete, lively coffee shop website — not just a landing page. Built with plain HTML, CSS, and JavaScript. No framework, no build step. Open `index.html` or deploy to any static host.
 
-**Demo live:** https://elskyx.github.io/kedai-kopi/
+**Live demo:** https://elskyx.github.io/kedai-kopi/
 
-## Fitur
+## Features
 
-- **Beranda** — hero, status buka/tutup real-time dari jam operasional, promo dengan countdown, menu andalan sticky stacking, testimoni, paket harga bertangga.
-- **Menu lengkap** — 18 item contoh dengan filter kategori, pencarian live, dan modal detail (pilihan suhu, level gula, jumlah).
-- **Keranjang** — drawer geser, ubah jumlah, total otomatis, tersimpan di `localStorage`, checkout menyusun pesan WhatsApp terformat.
-- **Reservasi meja** — form nama/tanggal/jam/jumlah orang/area, terkirim sebagai pesan WhatsApp; jam buka mingguan dengan penanda hari ini.
-- **Galeri lookbook** — grid stagger suasana kedai.
-- **Tentang + FAQ** — cerita kedai, statistik, akordeon FAQ halus (satu terbuka), jalur chat WhatsApp.
-- **Mobile-first** — bottom navigation ala aplikasi, CTA lengket, responsif 320–1440px, menghormati `prefers-reduced-motion`.
-- **Desain** — tipografi editorial (Newsreader + Archivo), palet netral krem/hitam dengan satu aksen oranye bakar, footer wordmark raksasa.
+- **Home** — hero, live open/closed status from opening hours, promo countdown, sticky signature menu, testimonials, and tiered package pricing.
+- **Full menu** — 18 sample items with category filters, live search, and a detail modal (temperature, sugar level, quantity).
+- **Cart** — slide-in drawer, quantity editing, automatic totals, `localStorage` persistence, and checkout that composes a formatted WhatsApp order.
+- **Table reservations** — name/date/time/guests/area form sent as a WhatsApp message, with weekly hours and today highlighted.
+- **Gallery lookbook** — staggered cafe atmosphere grid.
+- **About + FAQ** — cafe story, stats, smooth single-open FAQ accordion, WhatsApp chat path.
+- **Mobile-first** — app-style bottom navigation, sticky CTA, responsive 320–1440px, respects `prefers-reduced-motion`.
+- **Design** — editorial typography (Newsreader + Archivo), cream/black palette with one burnt-orange accent, giant footer wordmark.
 
-## Cara pakai / customize
+## Customize
 
-1. **Nama kedai** — cari-ganti teks `Kopi Senja` di `index.html` (logo, judul, footer wordmark, `<title>`).
-2. **Nomor WhatsApp** — ganti konstanta `WA` di baris pertama `app.js` (`6280000000000`) dengan nomor kedai format internasional tanpa `+`, dan ganti juga tautan `wa.me/6280000000000` di `index.html`.
-3. **Menu** — edit array `MENU` di `app.js`: nama, kategori (`kopi` / `nonkopi` / `makanan` / `paket`), harga, foto, deskripsi.
-4. **Alamat & jam buka** — alamat ada di hero, halaman reservasi, dan footer `index.html`; jam buka diatur array `HOURS` di `app.js` (Senin–Minggu), status buka/tutup mengikuti otomatis.
-5. **Foto** — ganti file di folder `assets/` dengan foto kedai sendiri, sesuaikan nama file di `index.html` dan `app.js`.
-6. **Warna** — ubah variabel CSS di `:root` pada `style.css` (`--paper`, `--ink`, `--accent`, `--dark`).
+1. **Cafe name** — find-and-replace `Kopi Senja` in `index.html` (logo, headings, footer wordmark, `<title>`).
+2. **WhatsApp number** — replace the `WA` constant at the top of `app.js` (`6280000000000`) with the cafe number in international format without `+`, and update the `wa.me/6280000000000` links in `index.html`.
+3. **Menu** — edit the `MENU` array in `app.js`: name, category (`kopi` / `nonkopi` / `makanan` / `paket`), price, photo, description.
+4. **Address & hours** — address lives in the hero, reservation page, and footer of `index.html`; hours are the `HOURS` array in `app.js` (Mon–Sun), and open/closed status follows automatically.
+5. **Photos** — replace files in `assets/` with your own cafe photos and update filenames in `index.html` and `app.js`.
+6. **Colors** — change the CSS variables in `:root` in `style.css` (`--paper`, `--ink`, `--accent`, `--dark`).
 
-Deploy: upload seluruh isi repo ke GitHub Pages, Netlify, Vercel, atau hosting statis lain. Tidak ada proses build.
+Deploy by uploading the repo contents to GitHub Pages, Netlify, Vercel, or any static host. No build process.
 
-## Struktur file
+## File structure
 
 ```
-index.html   — semua halaman (beranda, menu, galeri, reservasi, tentang) + footer
-style.css    — seluruh styling dan animasi
-app.js       — data menu, keranjang, reservasi, status buka, countdown, FAQ
-assets/      — foto menu/galeri dan font
-README.md    — file ini
+index.html   — all pages (home, menu, gallery, reservations, about) + footer
+style.css    — all styling and animation
+app.js       — menu data, cart, reservations, open status, countdown, FAQ
+assets/      — menu/gallery photos and fonts
+README.md    — this file
 ```
 
-## Catatan
+## Notes
 
-- Semua nama, menu, harga, testimoni, dan data di demo ini adalah **data contoh** untuk keperluan template.
-- Foto di folder `assets/` adalah aset contoh berlisensi pihak ketiga — ganti dengan foto sendiri sebelum dipakai komersial.
-- Font Newsreader dan Archivo berlisensi SIL Open Font License.
-
-## Kredit
-
-Dibuat oleh **Zennn Dev** — jasa pembuatan website untuk UMKM.
-Instagram [@zennndev.id](https://instagram.com/zennndev.id) · Telegram [@elskyyyx](https://t.me/elskyyyx)
+- All names, menu items, prices, testimonials, WhatsApp number, and address in this demo are **sample data**. Replace them before real use, and check photo licences before commercial use.
+- Built by [Zennn Dev](https://github.com/elskyx). Contact: Telegram [@elskyyyx](https://t.me/elskyyyx) · Instagram [@zennndev.id](https://instagram.com/zennndev.id)
