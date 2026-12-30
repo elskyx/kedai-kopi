@@ -23,7 +23,7 @@ h3{letter-spacing:-.02em}
 .sample{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;padding:4px 12px;border-radius:999px;text-transform:uppercase}
 .badge{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em}
 .chip{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700}
-.tab{position:relative}.tab::before{content:"";position:absolute;top:-14px;left:36px;width:110px;height:28px;background:inherit;border-radius:14px 14px 0 0}
+.tab{position:relative}
 /* nav */
 nav.topnav{position:sticky;top:0;z-index:80;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 nav.topnav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
@@ -180,7 +180,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--accent);outline-
 .foot-grid .live-status{display:inline-flex;align-items:center;gap:8px;background:#ffffff12;border:1px solid #ffffff2a;border-radius:999px;padding:6px 14px;margin:6px 0;color:var(--paper);font-weight:700;font-size:14px}
 .site-foot .btn:hover{transform:translateY(-2px) scale(1.02)}
 .site-foot .btn:active{transform:scale(.98)}
-.wordmark{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:clamp(72px,14vw,210px);line-height:.85;letter-spacing:-.015em;white-space:nowrap;transform:translateY(18%);user-select:none}
+.wordmark{font-family:Newsreader,Georgia,serif;font-weight:600;font-size:clamp(34px,12.4vw,210px);line-height:1;letter-spacing:-.015em;white-space:nowrap;box-sizing:border-box;height:.84em;padding-top:.16em;overflow:hidden;user-select:none}
 .wordmark span{display:inline-block;color:transparent;background:linear-gradient(180deg,#faf6ef 8%,#e7dcc6 42%,#c96a35 78%,#7a3c18 105%);-webkit-background-clip:text;background-clip:text;transition:transform .35s cubic-bezier(.2,.8,.2,1);will-change:transform}
 .foot-meta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:22px 0;border-top:1px solid #ffffff2a;color:#cfc4b2;font-size:14px}
 .to-top{background:#ffffff12;border:1px solid #ffffff2a;color:var(--paper);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px;transition:background .25s,transform .25s}
@@ -221,8 +221,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--accent);outline-
 .toast.on{opacity:1;transform:translate(-50%,0)}
 .bottom-nav{display:none}
 .reveal{transition:opacity .6s ease-out var(--d,0s),transform .6s ease-out var(--d,0s)}
-.js .wordmark.reveal{opacity:1;transform:translateY(18%)}
-.js .wordmark.reveal.in{opacity:1;transform:translateY(18%)}
+.js .wordmark.reveal{opacity:1;transform:none}
+.js .wordmark.reveal.in{opacity:1;transform:none}
 .js .reveal{opacity:0;transform:translateY(24px)}
 .js .reveal.in{opacity:1;transform:none}
 @media(max-width:980px){
@@ -250,5 +250,14 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--accent);outline-
  .toast{bottom:104px}
  .nav-wa{display:none}
 }
-@media(max-width:560px){.grid,.testi{grid-template-columns:1fr}.frow{grid-template-columns:1fr}.visit{gap:22px}.wrap{padding:0 18px}h1{font-size:clamp(40px,12vw,54px)}h2{font-size:clamp(32px,10vw,44px)}.lede{font-size:17px}.btn{padding:13px 20px}.hero-img img{height:320px}.look img{height:260px}.foot-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.grid,.testi{grid-template-columns:1fr}.frow{grid-template-columns:1fr}.visit{gap:22px}.wrap{padding:0 18px}h1{font-size:clamp(34px,10.5vw,54px);overflow-wrap:break-word}h2{font-size:clamp(32px,10vw,44px)}.lede{font-size:17px}.btn{padding:13px 20px}.hero-img img{height:320px}.look img{height:260px}.foot-grid{grid-template-columns:1fr}}
+@media(min-width:861px) and (max-width:960px){
+ nav.topnav .wrap{padding:0 20px;gap:12px}
+ .logo{font-size:22px}
+ .menu{gap:2px}
+ .menu button{padding:8px 10px;font-size:14px;white-space:nowrap}
+ .nav-actions{gap:8px}
+ .nav-wa{padding:9px 14px;font-size:14px;white-space:nowrap}
+ .cart-btn{padding:9px 14px;white-space:nowrap}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
