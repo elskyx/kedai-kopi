@@ -40,3 +40,8 @@ README.md    — this file
 
 - All names, menu items, prices, testimonials, WhatsApp number, and address in this demo are **sample data**. Replace them before real use, and check photo licences before commercial use.
 - Built by [Zennn Dev](https://github.com/elskyx). Contact: Telegram [@elskyyyx](https://t.me/elskyyyx) · Instagram [@zennndev.id](https://instagram.com/zennndev.id)
+
+## Forking & Use Permission
+
+Forking, copying, redistributing, or reusing this project requires prior written permission from Rizky Dwi Putra Piliang (elskyx / Zennn Dev). Contact: Telegram @elskyyyx or Instagram @zennndev.id.
+
